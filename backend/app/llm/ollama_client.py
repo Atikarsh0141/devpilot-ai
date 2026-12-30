@@ -1,21 +1,24 @@
 
 import requests
 
-OLLAMA_URL = "http://localhost:11434/api/generate"
-
-MODEL_NAME = "qwen2.5-coder:1.5b"
+from app.core.config import (
+    OLLAMA_BASE_URL,
+    OLLAMA_MODEL
+)
 
 
 def generate_response(prompt: str):
 
+    url = f"{OLLAMA_BASE_URL}/api/generate"
+
     payload = {
-        "model": MODEL_NAME,
+        "model": OLLAMA_MODEL,
         "prompt": prompt,
         "stream": False
     }
 
     response = requests.post(
-        OLLAMA_URL,
+        url,
         json=payload,
         timeout=180
     )
