@@ -1,29 +1,23 @@
+# Java JDK installation
+backend/oracleJdk-*/
 
 # Python
 __pycache__/
 *.pyc
 venv/
 .venv/
-.env
 
-# Node.js
+# Node
 node_modules/
 .next/
-out/
 
-# IDE
-.vscode/
-.idea/
+# Environment
+.env
 
-# Logs and databases
-*.log
+# Database
 *.db
 
-# Generated project files
+# Generated workspace
 workspace/repositories/
 workspace/patches/
 workspace/reports/
-
-# OS
-.DS_Store
-Thumbs.db
